@@ -14,5 +14,11 @@ A desktop-based Hospital Management System developed using Python, Tkinter and M
 - Tkinter
 - MySQL
 
+## How to Run:
+ 1. Install Python
+ 2. Install MySQL
+ 3. Import database
+ 4. Run hms.py
+
 ## Author
 Muskan
